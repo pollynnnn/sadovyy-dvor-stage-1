@@ -6,6 +6,8 @@
     "node": ">=22.12.0"
   },
   "scripts": {
+    "test": "dotenv -e .env.test -- vitest run",
+    "test:watch": "dotenv -e .env.test -- vitest",
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
@@ -18,7 +20,7 @@
     "db:studio": "prisma studio"
   },
   "dependencies": {
-    "@prisma/adapter-pg": "7.10.1",
+    "@prisma/adapter-pg": "^7.10.1",
     "@prisma/client": "^7.10.1",
     "@radix-ui/react-slot": "1.2.3",
     "bcryptjs": "2.4.3",
@@ -27,27 +29,29 @@
     "dotenv": "16.4.7",
     "lucide-react": "0.468.0",
     "next": "^16.4.6",
-    "pg": "8.13.1",
+    "pg": "^8.13.1",
     "react": "18.3.1",
     "react-dom": "18.3.1",
     "tailwind-merge": "2.5.5"
   },
   "devDependencies": {
     "@types/bcryptjs": "2.4.6",
-    "@types/node": "22.10.1",
-    "@types/pg": "8.11.10",
+    "@types/node": "^22.12.0",
+    "@types/pg": "^8.11.10",
     "@types/react": "18.3.12",
     "@types/react-dom": "18.3.1",
     "@typescript-eslint/eslint-plugin": "^8.74.0",
     "@typescript-eslint/parser": "^8.74.0",
     "autoprefixer": "10.4.20",
+    "dotenv-cli": "^11.1.0",
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.4.6",
     "postcss": "^8.5.34",
     "prisma": "^7.10.1",
     "tailwindcss": "3.4.17",
     "tsx": "^4.23.15",
-    "typescript": "5.7.2"
+    "typescript": "5.7.2",
+    "vitest": "^5.1.2"
   },
   "packageManager": "yarn@1.22.22+sha512.a6b2f7906b721bba3d67d4aff083df04dad64c399707841b7acf00f6b133b7ac24255f2652fa22ae3534329dc6180534e98d17432037ff6fd140556e2bb3137e"
 }
