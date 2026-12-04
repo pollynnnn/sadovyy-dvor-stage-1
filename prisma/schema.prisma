@@ -35,7 +35,11 @@ model User {
   email        String   @unique
   // В поле хранится bcrypt-хеш, а не исходный пароль.
   password     String   @map("password_hash")
-  role         UserRole @default(ADMIN)
+  role                     UserRole  @default(ADMIN)
+  passwordResetTokenHash   String?   @unique @map("password_reset_token_hash")
+  passwordResetExpires     DateTime? @map("password_reset_expires")
+  passwordResetRequestedAt DateTime? @map("password_reset_requested_at")
+  sessionVersion           Int       @default(0) @map("session_version")
   createdAt    DateTime @default(now())
   updatedAt    DateTime @updatedAt
 

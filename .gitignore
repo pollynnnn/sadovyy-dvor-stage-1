@@ -11,3 +11,7 @@ build/
 *.log
 .DS_Store
 *.tsbuildinfo
+
+# Загруженные изображения хранятся вне git и резервируются отдельно.
+storage/uploads/*
+!storage/uploads/.gitkeep
